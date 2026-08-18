@@ -26,4 +26,4 @@ Please review the privacy policies of these services separately.
 Your notes and drawings belong to you. We recommend using built-in Android security features (password, fingerprint) to secure the data on your device.
 
 ## 5. Contact Us
-If you have any questions about this policy, you can contact the developer via the RuStore support page or at: support@example.com (replace with your actual email).
+If you have any questions about this policy, you can contact the developer via the RuStore support page or at: artemikd33@yandex.ru.
